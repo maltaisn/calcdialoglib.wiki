@@ -38,6 +38,8 @@ To show the picker, you should call these two methods:
 - `dialog.setValue(BigDecimal value)`: Set the initial value to show. You can set `null` to initialize the dialog with no value and 0 will be shown. You must call this method every time the dialog is shown because the initial value gets reset when the dialog is dismissed.
 - `picker.show(FragmentManager fm, String tag)`: Shows the DialogFragment.
 
+The result is returned via the `CalcDialogCallback` in method `onValueEntered(BigDecimal value)`. If calculator didn't strip trailing zeroes, you can call `CalcDialog.stripTrailingZeroes(BigDecimal)` to strip them. To format the value to a String, use [`BigDecimal.toPlainString()`](https://docs.oracle.com/javase/7/docs/api/java/math/BigDecimal.html#toPlainString()). To format the value to a currency String you could use: `NumberFormat.getCurrencyInstance(Locale).format(BigDecimal)`. Android also offers [extensive number and currency formatting utils](https://developer.android.com/reference/android/icu/text/NumberFormat.html) for API >= 24.
+
 ## Calculator settings
 Many settings are available for the dialog, see [Calculator settings](https://github.com/maltaisn/calcdialoglib/wiki/Calculator-settings).
 
