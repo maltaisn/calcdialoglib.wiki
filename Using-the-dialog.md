@@ -38,5 +38,8 @@ To show the picker, you should call these two methods:
 - `dialog.setValue(BigDecimal value)`: Set the initial value to show. You can set `null` to initialize the dialog with no value and 0 will be shown. You must call this method every time the dialog is shown because the initial value gets reset when the dialog is dismissed.
 - `picker.show(FragmentManager fm, String tag)`: Shows the DialogFragment.
 
+## Calculator settings
+Many settings are available for the dialog, see [Calculator settings](https://github.com/maltaisn/calcdialoglib/wiki/Calculator-settings).
+
 ## Screenshots
 Coming soon
