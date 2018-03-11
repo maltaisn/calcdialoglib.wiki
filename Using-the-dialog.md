@@ -43,5 +43,5 @@ The result is returned via the `CalcDialogCallback` in method `onValueEntered(Bi
 ## Calculator settings
 Many settings are available for the dialog, see [Calculator settings](https://github.com/maltaisn/calcdialoglib/wiki/Calculator-settings).
 
-## Screenshots
-Coming soon
+## Screenshot
+<img src="https://github.com/maltaisn/calcdialoglib/blob/master/screenshots/demo.gif?raw=true" alt="Demo" width="400px"/>
