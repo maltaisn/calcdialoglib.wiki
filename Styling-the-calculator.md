@@ -48,5 +48,6 @@ Parent style name is always the same as the attribute name, but starts with a ca
 
 #### Erase button attributes
 - `calcEraseBtnStyle`: Style for the erase button. `EraseButton` view class allows two other attributes:
-    - `eraseBtnHoldDelay`: Time in milliseconds before quick erase mode begins.
-    - `eraseBtnHoldSpeed`: Time between each erasure in quick erase mode.
+    - `calcEraseBtnHoldDelay`: Time in milliseconds before quick erase mode begins.
+    - `calcEraseBtnHoldSpeed`: Time between each erasure in quick erase mode.
+    - `calcEraseAllOnHold`: If true, holding the erase button has the same effect as the dialog's Clear button.
