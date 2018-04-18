@@ -44,7 +44,7 @@ Parent style name is always the same as the attribute name, but starts with a ca
 - `calcOperationBtnStyle`: Style for the operation buttons (+, -, ×, ÷ and = buttons).
 - `calcDialogButtonStyle`: Style for the dialog buttons.
 - `calcButtonTexts`: String array of captions for the calculator's buttons. Default values can be viewed [here](https://github.com/maltaisn/calcdialoglib/blob/master/library/src/main/res/values/donottranslate.xml).
-- `calcErrors`: String array of errors. Default values can be viewed [here](https://github.com/maltaisn/calcdialoglib/blob/master/library/src/main/res/values/strings.xml).
+- `calcErrors`: String array of errors. Default values can be viewed [here](https://github.com/maltaisn/calcdialoglib/blob/master/calcdialog/src/main/res/values/strings.xml).
 
 #### Erase button attributes
 - `calcEraseBtnStyle`: Style for the erase button. `EraseButton` view class allows two other attributes:
