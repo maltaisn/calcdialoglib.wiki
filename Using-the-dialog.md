@@ -1,7 +1,7 @@
 Here's an example activity that shows a calculator dialog on a button click.
 
 ```java
-public class MainActivity extends Activity implements CalcDialog.CalcDialogCallback {
+public class MainActivity extends AppCompatActivity implements CalcDialog.CalcDialogCallback {
 
     private BigDecimal value;
 
@@ -20,7 +20,7 @@ public class MainActivity extends Activity implements CalcDialog.CalcDialogCallb
             @Override
             public void onClick(View v) {
                 calcDialog.setValue(value);
-                calcDialog.show(getFragmentManager(), "calc_dialog");
+                calcDialog.show(getSupportFragmentManager(), "calc_dialog");
             }
         });
     }
