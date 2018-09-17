@@ -14,13 +14,13 @@ You can change attribute in your app's `styles.xml`
     <!-- This line changes the dialog's maximum height -->
     <item name="calcDialogMaxHeight">300dp</item>
 
-    <!-- This line changes the operation buttons' style -->
+    <!-- These lines change the style of operation buttons -->
     <item name="calcOperationBtnStyle">@style/CustomCalcOperationBtnStyle</item>
+    <item name="calcOperationBtnColor">#000000</item>
 </style>
 
 <style name="CustomCalcOperationBtnStyle" parent="CalcOperationBtnStyle">
     <!-- Don't forget to specify the parent! -->
-    <item name="android:background">#000000</item>
     <item name="android:textColor">#ffffff</item>
 </style>
 ```
