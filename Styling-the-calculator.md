@@ -41,7 +41,9 @@ Parent style name is always the same as the attribute name, but starts with a ca
 #### Calculator attributes
 - `calcValueStyle`: Style for the value display in the header.
 - `calcNumberBtnStyle`:  Style for the number buttons (0-9, decimal point and sign buttons).
+- `calcNumberBtnColor`:  Color for the number buttons.
 - `calcOperationBtnStyle`: Style for the operation buttons (+, -, ×, ÷ and = buttons).
+- `calcOperationBtnColor`:  Color for the operation buttons.
 - `calcDialogButtonStyle`: Style for the dialog buttons.
 - `calcButtonTexts`: String array of captions for the calculator's buttons. Default values can be viewed [here](https://github.com/maltaisn/calcdialoglib/blob/master/calcdialog/src/main/res/values/donottranslate.xml).
 - `calcErrors`: String array of errors. Default values can be viewed [here](https://github.com/maltaisn/calcdialoglib/blob/master/calcdialog/src/main/res/values/strings.xml).
