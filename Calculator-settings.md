@@ -32,3 +32,6 @@ Many settings are available to you to change the default behaviour of the calcul
 
 - **`setShowAnswerButton(boolean show)`**:
     - `show`: Whether to show answer button or not. By default answer button is not shown. If true, answer button will replace equal button after an operation button is clicked.
+
+- **`setShowSignButton(boolean show)`**:
+    - `show`: Whether to show sign button or not. By default answer button is shown.
