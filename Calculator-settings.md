@@ -10,9 +10,6 @@ Many settings are available to you to change the default behaviour of the calcul
 - **`setRoundingMode(RoundingMode roundingMode)`**: Set the rounding mode for calculations.
     - `roundingMode`: One value in enum [`RoundingMode`](https://docs.oracle.com/javase/7/docs/api/java/math/RoundingMode.html) except `RoundingMode.UNNECESSARY`. Defaut rounding mode is `RoundingMode.HALF_UP`.
     
-- **`setStripTrailingZeroes(boolean strip)`**:
-    - `strip`: Whether to strip trailing zeroes or not. By default they are stripped.
-    
 - **`setSignCanBeChanged(boolean canBeChanged, int sign)`**:
     - `canBeChanged`: Whether sign can be changed or not. If true, no value with a wrong sign can be returned and an error will be displayed.
     - `sign`: If `canBeChanged` is true, which sign to force, either `-1` or `1`. Otherwise use any value.
