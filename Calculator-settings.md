@@ -1,5 +1,26 @@
 Many settings are available to you to change the default behaviour of the calculator. The settings can be changed on the `CalcSettings` object returned by `CalcDialog.getSettings()`. Each method returns the settings object to allow method chaining.
 
+Here's an example of changing the settings in Kotlin. All the values used here are the defaults.
+```kotlin
+val dialog = CalcDialog()
+dialog.settings.apply {
+    requestCode = 0
+    initialValue = null
+    numberFormat = NumberFormat.instance
+    minValue = BigDecimal("-1e10")
+    maxValue = BigDecimal("1e10")
+    numpadLayout = CalcNumpadLayout.CALCULATOR
+    expressionShown = false
+    expressionEditable = false
+    zeroShownWhenNoValue = true
+    answerBtnShown = false
+    signBtnShown = true
+    shouldEvaluateOnOperation = true
+    orderOfOperationsApplied = true
+}
+```
+
+## Settings
 - **`setRequestCode(int requestCode)`**: If you use multiple dialog, this can be used to tell them apart when the callback is called.
 
 - **`setInitialValue(@Nullable BigDecimal value)`**: Set initial value to show. It must be within minimum and maximum values. If null, zero will be shown. By default, initial value is null.
