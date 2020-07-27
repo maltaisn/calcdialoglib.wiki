@@ -45,39 +45,3 @@ Many settings are available for the dialog through `CalcDialog.getSettings()`, s
 
 ## Screenshot
 <img src="https://github.com/maltaisn/calcdialoglib/blob/master/screenshots/demo2.gif?raw=true" alt="Demo" width="400px"/>
-
-## With the Navigation Component
-
-To integrate the dialog to your navigation graph, add the following destination:
-```xml
-<dialog
-    android:id="@+id/calc_dialog"
-    android:name="com.maltaisn.calcdialog.CalcDialog"
-    >
-    <argument
-        android:name="settings"
-        app:argType="com.maltaisn.calcdialog.CalcSettings"
-        />
-</dialog>
-```
-Also add this action wherever the dialog can be shown:
-```xml
-<action
-    android:id="@+id/show_calc_dialog"
-    app:destination="@id/calc_dialog"
-    />
-```
-The dialog can then be shown like this:
-```kotlin
-findNavController().navigate(R.id.calc_dialog, bundleOf(
-    "settings" to CalcSettings().apply { 
-        // Customize settings here...
-    }
-))
-```
-Or with safe args enabled:
-```
-findNavController().navigate(MyFragmentDirections.showCalcDialog(CalcSettings().apply {
-    // Customize settings here...
-}))
-```
